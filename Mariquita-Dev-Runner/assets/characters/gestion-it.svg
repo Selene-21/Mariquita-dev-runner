@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 130" role="img" aria-label="Gestión IT">
+  <style>
+    .cape { transform-box: fill-box; transform-origin: 50% 0; animation: flap 0.8s ease-in-out infinite alternate; }
+    @keyframes flap { from { transform: skewX(-4deg); } to { transform: skewX(5deg); } }
+    @media (prefers-reduced-motion: reduce) { .cape { animation: none; } }
+  </style>
+  <!-- Pelo de atrás -->
+  <path d="M30 30 Q26 64 36 70 L64 70 Q74 64 70 30 Z" fill="#3e2723" stroke="#0b1730" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Capa -->
+  <path class="cape" d="M32 50 Q18 90 14 122 Q50 112 86 122 Q82 90 68 50 Z" fill="#ffb300" stroke="#0b1730" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Piernas y botas -->
+  <rect x="38" y="92" width="10" height="26" rx="4" fill="#5e35b1" stroke="#0b1730" stroke-width="4"/>
+  <rect x="52" y="92" width="10" height="26" rx="4" fill="#5e35b1" stroke="#0b1730" stroke-width="4"/>
+  <path d="M33 124 Q33 114 48 114 L48 124 Z" fill="#ffb300" stroke="#0b1730" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 114 Q67 114 67 124 L52 124 Z" fill="#ffb300" stroke="#0b1730" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Brazos en jarra -->
+  <path d="M36 56 Q20 66 34 82" stroke="#0b1730" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M64 56 Q80 66 66 82" stroke="#0b1730" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M36 56 Q20 66 34 82" stroke="#7e57c2" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M64 56 Q80 66 66 82" stroke="#7e57c2" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Torso -->
+  <path d="M34 54 Q36 48 50 48 Q64 48 66 54 L64 96 L36 96 Z" fill="#7e57c2" stroke="#0b1730" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="35" y="84" width="30" height="7" fill="#ffb300" stroke="#0b1730" stroke-width="3"/>
+  <!-- Emblema IT -->
+  <circle cx="50" cy="66" r="11" fill="#ffd54f" stroke="#0b1730" stroke-width="3.5"/>
+  <text x="50" y="71" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="13" font-weight="900" fill="#0b1730">IT</text>
+  <!-- Cabeza -->
+  <circle cx="50" cy="32" r="16" fill="#c68642" stroke="#0b1730" stroke-width="4"/>
+  <path d="M33 32 Q32 12 50 12 Q68 12 67 32 Q60 22 50 24 Q40 22 33 32 Z" fill="#3e2723" stroke="#0b1730" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Antifaz -->
+  <path d="M36 30 Q50 25 64 30 Q64 38 57 37 Q50 34 43 37 Q36 38 36 30 Z" fill="#ffb300" stroke="#0b1730" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="44" cy="32" r="2.6" fill="#0b1730"/>
+  <circle cx="56" cy="32" r="2.6" fill="#0b1730"/>
+  <path d="M43 41 Q50 47 57 41" stroke="#0b1730" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  <!-- Brillo -->
+  <path d="M84 16 L86 22 L92 24 L86 26 L84 32 L82 26 L76 24 L82 22 Z" fill="#ffd54f" stroke="#0b1730" stroke-width="2" stroke-linejoin="round"/>
+</svg>
