@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Scrum Master">
+  <!-- Hombros con buzo -->
+  <path d="M10 80 Q10 56 40 56 Q70 56 70 80 Z" fill="#ff8a65" stroke="#0b1730" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M32 57 L40 68 L48 57" fill="none" stroke="#0b1730" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Post-it en el pecho -->
+  <rect x="50" y="64" width="12" height="12" fill="#ffd54f" stroke="#0b1730" stroke-width="2.5" transform="rotate(8 56 70)"/>
+  <!-- Cabeza -->
+  <circle cx="40" cy="34" r="19" fill="#e0ac69" stroke="#0b1730" stroke-width="4"/>
+  <path d="M21 32 Q20 13 40 13 Q60 13 59 30 Q52 22 40 23 Q28 23 21 32 Z" fill="#6d4c41" stroke="#0b1730" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Ojos y sonrisa -->
+  <circle cx="33" cy="35" r="2.8" fill="#0b1730"/>
+  <circle cx="47" cy="35" r="2.8" fill="#0b1730"/>
+  <path d="M33 44 Q40 50 47 44" stroke="#0b1730" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  <!-- Auriculares con micrófono -->
+  <path d="M19 34 Q19 9 40 9 Q61 9 61 34" stroke="#0b1730" stroke-width="4" fill="none"/>
+  <rect x="14" y="28" width="9" height="14" rx="4" fill="#4fc3f7" stroke="#0b1730" stroke-width="3"/>
+  <rect x="57" y="28" width="9" height="14" rx="4" fill="#4fc3f7" stroke="#0b1730" stroke-width="3"/>
+  <path d="M19 41 Q22 50 31 50" stroke="#0b1730" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <circle cx="32" cy="50" r="3" fill="#0b1730"/>
+</svg>
